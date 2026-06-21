@@ -1,0 +1,26 @@
+{
+  "MLP": {
+    "model": "MLP",
+    "accuracy": 0.8979,
+    "accuracy_percentage": "89.79%",
+    "epochs": 50,
+    "batch_size": 128,
+    "learning_rate": 0.001
+  },
+  "CNN": {
+    "model": "CNN",
+    "accuracy": 0.9224,
+    "accuracy_percentage": "92.24%",
+    "epochs": 25,
+    "batch_size": 128,
+    "learning_rate": 0.001
+  },
+  "RNN": {
+    "model": "RNN (LSTM)",
+    "accuracy": 0.9061,
+    "accuracy_percentage": "90.61%",
+    "epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.001
+  }
+}
